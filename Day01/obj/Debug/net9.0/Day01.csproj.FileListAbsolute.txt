@@ -1,0 +1,14 @@
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/bin/Debug/net9.0/Day01
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/bin/Debug/net9.0/Day01.deps.json
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/bin/Debug/net9.0/Day01.runtimeconfig.json
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/bin/Debug/net9.0/Day01.dll
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/bin/Debug/net9.0/Day01.pdb
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/Day01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/Day01.AssemblyInfoInputs.cache
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/Day01.AssemblyInfo.cs
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/Day01.csproj.CoreCompileInputs.cache
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/Day01.dll
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/refint/Day01.dll
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/Day01.pdb
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/Day01.genruntimeconfig.cache
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/Day01/obj/Debug/net9.0/ref/Day01.dll

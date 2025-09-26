@@ -1,0 +1,11 @@
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/bin/Debug/net9.0/LoadFile.deps.json
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/bin/Debug/net9.0/LoadFile.dll
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/bin/Debug/net9.0/LoadFile.pdb
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/LoadFile.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/LoadFile.AssemblyInfoInputs.cache
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/LoadFile.AssemblyInfo.cs
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/LoadFile.csproj.CoreCompileInputs.cache
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/LoadFile.dll
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/refint/LoadFile.dll
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/LoadFile.pdb
+/Users/ps/Documents/GitHub/AdventOfCode2024/AdventofCode2024/LoadFile/obj/Debug/net9.0/ref/LoadFile.dll
