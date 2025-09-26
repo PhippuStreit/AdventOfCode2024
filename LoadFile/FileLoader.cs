@@ -1,6 +1,9 @@
 ﻿namespace LoadFile;
 
-public class Class1
+public class FileLoader
 {
-
+    public string[] LoadLines(string filePath)
+    {
+        return System.IO.File.ReadAllLines(filePath);
+    }
 }
